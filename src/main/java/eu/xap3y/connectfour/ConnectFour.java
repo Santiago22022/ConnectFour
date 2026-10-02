@@ -40,7 +40,7 @@ public final class ConnectFour extends JavaPlugin {
     public static final String VERSION_UPSTREAM_URL = "https://raw.githubusercontent.com/xap3y/ConnectFour/main/VER";
     public static int totalGames = 0;
     public static int totalDraws = 0;
-    public static final String VERSION = "1.5.3";
+    public static final String VERSION = "1.5.4";
     public static String language = "en";
 
     @Getter
@@ -108,7 +108,7 @@ public final class ConnectFour extends JavaPlugin {
                 }
                 if (!result.isUpToDate()) {
                     texter.console("&eThere is a new version available! &7(&4" + VERSION + " &9-> &2" + result.latestVersion() + "&7)");
-                    texter.console("&fDownload it at: &bhttps://www.spigotmc.org/resources/connect-four-1v1-gui-minigame-1-8-8-1-21.117864/");
+                    texter.console("&fDownload it at: &bhttps://modrinth.com/plugin/connectfour");
                 }
             });
         }
